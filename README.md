@@ -1,11 +1,15 @@
-# Brisa · Versiones
+# Brisa · Distribución
 
-Archivos compilados de Brisa, la app de la casa. Los equipos se actualizan solos desde acá; el código fuente es privado.
+Control del hogar desde Android, Windows y Lenovo Legion Go S.
 
-| Archivo | Uso |
+[Consultar versiones y notas de publicación](https://github.com/luccaOpro/brisa-releases/releases)
+
+## Actualizaciones
+
+Para el uso habitual, mantené el canal estable. Las versiones beta permiten probar cambios antes de su publicación general.
+
+| Archivo | Contenido |
 | --- | --- |
-| [Releases](../../releases) | App para Android (`.apk`) y programa para Windows (`.exe`). Las marcadas como *pre-release* son betas. |
-| `estable.json` | Última versión estable. |
-| `beta.json` | Última versión beta. |
-
-Cada versión está firmada: los equipos rechazan cualquier archivo que no tenga esa firma.
+| [`estable.json`](estable.json) | Versión estable |
+| [`beta.json`](beta.json) | Versión de prueba |
+| [`lenovo.json`](lenovo.json) | Distribución para Lenovo Legion Go S |
